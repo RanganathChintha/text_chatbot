@@ -1,0 +1,10 @@
+pdfplumber
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+faiss-cpu
+huggingface-hub
+python-dotenv
+sentence-transformers
+langchain-groq
